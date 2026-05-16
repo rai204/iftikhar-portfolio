@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iftikhar Ali | Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Iftikhar Ali - Flutter App Developer, Full Stack Developer, AI Ads Creator, and Animation Video Creator.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="logo.png" alt="Logo" class="logo-img">
+                Iftikhar<span>.Dev</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <p class="greeting">Hello, I'm</p>
+                <h1 class="name">Iftikhar Ali</h1>
+                <h2 class="title">
+                    <span class="typewriter">Flutter & Full Stack Developer</span>
+                </h2>
+                <p class="description">
+                    Motivated Computer Science student skilled in Flutter, Laravel, and Python AI/ML, passionate about building scalable and user-friendly applications.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Hire Me</a>
+                    <a href="Iftikhar_Ali_CV.pdf" target="_blank" class="btn btn-outline download-cv">
+                        <span>Download CV</span> <i class="fas fa-download"></i>
+                    </a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/rai204" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/iftikhar-ali-4ba2a432a/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" target="_blank" aria-label="Upwork"><i class="fas fa-up-right-from-square"></i></a>
+                    <a href="#" target="_blank" aria-label="Fiverr"><i class="fas fa-star"></i></a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <div class="blob-bg"></div>
+                <img src="profile.png"
+                    alt="Iftikhar Ali" class="hero-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Motivated Computer Science student with a strong academic background (3.93 CGPA) and hands-on experience in modern software development technologies.
+                    </p>
+                    <p>
+                        Skilled in <strong>Flutter mobile app development</strong>, full-stack web development using <strong>Laravel</strong>, and <strong>AI/ML with Python</strong>. Passionate about building scalable, user-friendly applications and continuously improving technical expertise. Seeking opportunities to apply development skills in real-world projects and grow as a professional AI Engineer and Full Stack Developer.
+                    </p>
+                    <div class="personal-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span>Location</span>
+                                <p>Okara, Punjab, Pakistan</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span>Email</span>
+                                <p><a href="mailto:rikbcs204@gmail.com">rikbcs204@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <span>Phone</span>
+                                <p><a href="tel:+923235641385">+92 323 5641385</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-language"></i>
+                            <div>
+                                <span>Languages</span>
+                                <p>Urdu (Native), English (Professional)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section bg-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">My Skills</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="skills-grid">
+                <!-- Mobile & Web Development -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Mobile & Web Dev</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i class="fab fa-flutter"></i> Flutter</span>
+                        <span class="skill-tag"><i class="fas fa-bullseye"></i> Dart</span>
+                        <span class="skill-tag"><i class="fab fa-html5"></i> HTML/CSS</span>
+                        <span class="skill-tag"><i class="fab fa-js"></i> JavaScript</span>
+                        <span class="skill-tag"><i class="fab fa-php"></i> PHP (Laravel)</span>
+                    </div>
+                </div>
+                <!-- AI & Core -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-brain"></i> AI & Core</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i class="fab fa-python"></i> Python (AI/ML)</span>
+                        <span class="skill-tag"><i class="fas fa-c"></i> C++</span>
+                    </div>
+                </div>
+                <!-- Database & Cloud -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-cloud"></i> Cloud & Database</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i class="fas fa-fire"></i> Firebase</span>
+                        <span class="skill-tag"><i class="fas fa-cloud-upload-alt"></i> Cloudinary</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Education Journey</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 - 2027</div>
+                        <h3 class="timeline-title">BS Computer Science</h3>
+                        <h4 class="timeline-subtitle">COMSATS University Islamabad, Sahiwal Campus</h4>
+                        <p>Currently in 7th Semester (In Progress).</p>
+                        <span class="badge">CGPA: 3.93</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2019 - 2021</div>
+                        <h3 class="timeline-title">FSc Pre-Medical</h3>
+                        <h4 class="timeline-subtitle">Punjab Group of Colleges, Okara</h4>
+                        <span class="badge">Marks: 1024 / 1100</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2017 - 2019</div>
+                        <h3 class="timeline-title">Matriculation</h3>
+                        <h4 class="timeline-subtitle">Govt CMR High School Okara</h4>
+                        <span class="badge">Marks: 922 / 1100</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects section bg-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?q=80&w=800&auto=format&fit=crop"
+                            alt="FitTwin App">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>FitTwin App</h3>
+                        <p>Developed a fitness mobile application using Flutter. Integrated Firebase for robust authentication and secure real-time data management.</p>
+                        <div class="project-tech">
+                            <span>Flutter</span>
+                            <span>Firebase</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=800&auto=format&fit=crop"
+                            alt="Inventory Management System">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Inventory Management System</h3>
+                        <p>Built a full-stack web application for managing inventory operations with full CRUD functionality.</p>
+                        <div class="project-tech">
+                            <span>HTML/CSS/JS</span>
+                            <span>PHP (Laravel)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="services section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Experience & Languages</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Work Experience</h3>
+                    <p>No formal experience yet, but eager to apply my development skills in real-world projects and grow professionally.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h3>Languages</h3>
+                    <p><strong>Urdu:</strong> Native<br><strong>English:</strong> Fluent</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section bg-alt">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h3>Let's work together!</h3>
+                    <p>I'm currently available for freelance work, internships, and remote job opportunities. Feel free
+                        to reach out to me.</p>
+                    <div class="contact-methods">
+                        <div class="method">
+                            <div class="method-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="method-details">
+                                <span>Email Me</span>
+                                <a href="mailto:rikbcs204@gmail.com">rikbcs204@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="method">
+                            <div class="method-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div class="method-details">
+                                <span>Call Me</span>
+                                <a href="tel:+923235641385">+92 323 5641385</a>
+                            </div>
+                        </div>
+                        <div class="method">
+                            <div class="method-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="method-details">
+                                <span>Location</span>
+                                <p>Okara, Punjab, Pakistan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">
+                        <span>Send Message</span> <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <img src="logo.png" alt="Logo" class="logo-img">
+                        Iftikhar<span>.Dev</span>
+                    </a>
+                    <p>Building high-quality applications and creative content.</p>
+                </div>
+                <div class="footer-social">
+                    <h3>Follow Me</h3>
+                    <div class="social-links">
+                        <a href="#" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" target="_blank" aria-label="Upwork"><i class="fas fa-up-right-from-square"></i></a>
+                        <a href="#" target="_blank" aria-label="Fiverr"><i class="fas fa-star"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Iftikhar Ali. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
